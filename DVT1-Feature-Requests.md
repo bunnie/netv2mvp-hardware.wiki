@@ -4,6 +4,9 @@ Two-color (red/green) LED per HDMI port | mithro | Differentiate presence from s
 Ethernet port | mithro/f0f | Useful for dev and hax | INFO
 
 
+ -- You could just support RGMII over the hax port - it only needs ~15 signals and they only run at ~125MHz...
+
+
 Status states:
 * ACCEPT - Feature request to be implemented, but not yet done
 * INFO - Designer needs more info to accept or implement
