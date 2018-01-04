@@ -13,7 +13,7 @@ FPGA reset | |
 SPI config | |
 DDR3 | PASS |
 TX0 video path | PASS |
-RX0 video path | testing |
+RX0 video path | PASS |
 EDID snooping | |
 EDID override | |
 HPD override | |
