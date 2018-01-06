@@ -1,7 +1,7 @@
 Feature | Requester | Reason | Status
 --------|-----------|--------|------
 Two-color (red/green) LED per HDMI port | mithro | Differentiate presence from signal lock | ACCEPTED
-Ethernet port | mithro/f0f | Useful for dev and hax | INFO
+Ethernet port / RGMII | mithro/f0f | Useful for dev and hax | copy from https://github.com/timvideos/HDMI2USB-numato-opsis-hardware/blob/master/doc/Numato-Opsis-v3-prod-3-g83e7bd5.pdf
 Add done, init, trigger to Rpi header | mithro | various contingency | INFO
 Connect hax header to spare pins on PCI-e slot | mithro | ease of expansion; ~10MHz speeds anticipated | ACCEPT
 Convert SMB pins going to PCI-e to be diff | mithro | to allow for AUX channel with PCImech -> DP adapter | ACCEPT
