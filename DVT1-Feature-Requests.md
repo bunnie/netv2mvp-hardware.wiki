@@ -6,6 +6,9 @@ Add done, init, trigger to Rpi header | mithro | various contingency | INFO
 Connect hax header to spare pins on PCI-e slot | mithro | ease of expansion; ~10MHz speeds anticipated | ACCEPT
 Convert SMB pins going to PCI-e to be diff | mithro | to allow for AUX channel with PCImech -> DP adapter | ACCEPT
 Reduce hax port | bunnie | most other spare signals consumed by feature requests | ACCEPT
+Jumpers to remove DDC bypass on TX0/RX0 | florent | Allow EDID generation for RX0 by FPGA | ACCEPT
+PCIe x4 to SATA x4 adapter + 150MHz oscillotor | florent | allow for video recording directly to SSD | (accessory)
+uSD slot wired as full SD direct to FPGA | florent | allow for linux boot from FPGA directly | INFO
 
  -- You could just support RGMII over the hax port - it only needs ~15 signals and they only run at ~125MHz...
 
