@@ -9,6 +9,7 @@ Reduce hax port | bunnie | most other spare signals consumed by feature requests
 Jumpers to remove DDC bypass on TX0/RX0 | florent | Allow EDID generation for RX0 by FPGA | ACCEPT
 PCIe x4 to SATA x4 adapter + 150MHz oscillotor | florent | allow for video recording directly to SSD | (accessory)
 uSD slot wired as full SD direct to FPGA | florent | allow for linux boot from FPGA directly | INFO
+XC7A50T variant for dev use | florent | allow for larger dev designs | ACCEPT (as variant)
 
  -- You could just support RGMII over the hax port - it only needs ~15 signals and they only run at ~125MHz...
 
