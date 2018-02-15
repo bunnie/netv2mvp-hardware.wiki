@@ -2,7 +2,7 @@ Feature | Requester | Reason | Status
 --------|-----------|--------|------
 Two-color (red/green) LED per HDMI port | mithro | Differentiate presence from signal lock | WIP
 Ethernet port / MII | mithro/f0f | Useful for dev and hax | looking at KSZ8081RND for 100Mbit
-Add done, init, trigger to Rpi header | mithro | various contingency | INFO
+Add done, init, trigger to Rpi header | mithro | various contingency | DONE
 Connect hax header to spare pins on PCI-e slot | mithro | ease of expansion; ~10MHz speeds anticipated | WIP
 Convert SMB pins going to PCI-e to be diff | mithro | to allow for AUX channel with PCImech -> DP adapter | ACCEPT
 Reduce hax port | bunnie | most other spare signals consumed by feature requests | WIP
