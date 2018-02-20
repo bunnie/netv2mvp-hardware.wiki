@@ -1,14 +1,14 @@
 Feature | Requester | Reason | Status
 --------|-----------|--------|------
-Two-color (red/green) LED per HDMI port | mithro | Differentiate presence from signal lock | SCHDONE
-Ethernet port / MII | mithro/f0f | Useful for dev and hax | SCHDONE
-Add done, init, trigger to Rpi header | mithro | various contingency | SCHDONE
-Connect hax header to spare pins on PCI-e slot | mithro | ease of expansion; ~10MHz speeds anticipated | SCHDONE
-Convert SMB pins going to PCI-e to be diff | mithro | to allow for AUX channel with PCImech -> DP adapter | SCHDONE
+Two-color (red/green) LED per HDMI port | mithro | Differentiate presence from signal lock | DONE
+Ethernet port / MII | mithro/f0f | Useful for dev and hax | DONE
+Add done, init, trigger to Rpi header | mithro | various contingency | DONE
+Connect hax header to spare pins on PCI-e slot | mithro | ease of expansion; ~10MHz speeds anticipated | DONE
+Convert SMB pins going to PCI-e to be diff | mithro | to allow for AUX channel with PCImech -> DP adapter | DONE
 Reduce hax port | bunnie | most other spare signals consumed by feature requests | DONE
-Jumpers to remove DDC bypass on TX0/RX0 | florent | Allow EDID generation for RX0 by FPGA | SCHDONE
+Jumpers to remove DDC bypass on TX0/RX0 | florent | Allow EDID generation for RX0 by FPGA | DONE
 PCIe x4 to SATA x4 adapter + 150MHz oscillotor | florent | allow for video recording directly to SSD | (accessory)
-uSD slot wired as full SD direct to FPGA | florent | allow for linux boot from FPGA directly | SCHDONE
+uSD slot wired as full SD direct to FPGA | florent | allow for linux boot from FPGA directly | DONE
 XC7A50T variant for dev use | florent | allow for larger dev designs | ACCEPT (as variant)
 
 
